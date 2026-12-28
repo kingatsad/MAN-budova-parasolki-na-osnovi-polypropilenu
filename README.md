@@ -1,0 +1,1 @@
+# MAN-budova-parasolki-na-osnovi-polypropilenu
